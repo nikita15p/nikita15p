@@ -1,12 +1,12 @@
 # Nikita Pande
 
-👋 Hello! I'm a hands-on engineering leader with 13+ years of experience in building complex distributed systems. I'm passionate about exploring and learning new technologies and love problem solving.
+👋 Hello! I'm a hands-on engineering leader with 14+ years of experience in building complex distributed systems. I'm passionate about exploring and learning new technologies and love problem solving.
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=nikita15p)
 
 ## About Me
 
-I have a strong background in designing, developing, and leading complex engineering projects. My experience spans across various domains, including big data, cloud computing, and blockchain. I am currently a Senior Engineering Manager at Visa Inc. I'm focused on driving innovation and delivering high-quality solutions.
+I have a strong background in designing, developing, and leading complex engineering projects. My experience spans across various domains, including big data, cloud computing, and blockchain. I am currently a Senior Engineering Manager at Target India. I'm focused on driving innovation and delivering high-quality solutions.
 
 Here are some of my key skills and areas of expertise:
 * Big Data Platform
